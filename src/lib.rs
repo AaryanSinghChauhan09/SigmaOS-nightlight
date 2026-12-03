@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-nightlight — SigmaOS nightlight component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-nightlight — SigmaOS nightlight component SigmaOS-native component
 //!
 //! Omarchy/Hyprland-style shell config: monitors, keybinds, exec-once; fail-fast validation, deterministic render.
 //! Principles: single responsibility, fail-fast, defensive programming,
