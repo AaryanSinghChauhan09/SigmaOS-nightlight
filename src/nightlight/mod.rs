@@ -173,7 +173,7 @@ impl NightlightManager {
 
     /// Set custom temperature
     pub fn set_temperature(&mut self, kelvin: u32) -> Result<(), String> {
-        if kelvin < 1000 || kelvin > 10000 {
+        if !(1000..=10000).contains(&kelvin) {
             return Err("Temperature must be between 1000K and 10000K".to_string());
         }
         self.current_temperature = ColorTemperature::new(kelvin);
