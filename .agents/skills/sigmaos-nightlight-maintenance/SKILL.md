@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nightlight-maintenance
-description: Maintain SigmaOS-nightlight (system): SigmaOS night light and blue-light filter
+description: "Maintain SigmaOS-nightlight (system): SigmaOS night light and blue-light filter"
 ---
 
 # SigmaOS-nightlight Maintenance & Parity Skill
