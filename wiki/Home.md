@@ -4,7 +4,7 @@ SigmaOS night light and blue-light filter
 
 ## Overview
 
-`SigmaOS-nightlight` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-nightlight` — SigmaOS night light and blue-light filter. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
