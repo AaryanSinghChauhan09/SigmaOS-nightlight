@@ -4,7 +4,7 @@ SigmaOS night light and blue-light filter
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-nightlight`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
