@@ -3,7 +3,7 @@ name = "sigmaos_nightlight"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS nightlight component SigmaOS-native component"
+description = "SigmaOS night light and blue-light filter"
 
 [lib]
 name = "sigmaos_nightlight"
