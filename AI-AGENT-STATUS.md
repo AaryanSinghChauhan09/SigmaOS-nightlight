@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-nightlight
-- **Description:** SigmaOS night light and blue-light filter
+- **Description:** Night light and blue-light filter
 - **Implementation:** Rust — 5 source file(s), ~955 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
 - **Last commit:** docs(readme): replace placeholder See-Also tails with registry descriptions (2026-12-23)
-- **Working tree:** clean
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 
